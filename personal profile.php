@@ -148,12 +148,12 @@
 
 <!-- NAVBAR -->
 <nav>
-    <h2>Bonface</h2>
+    <h2>Jomo Stailo</h2>
     <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="profile.html">Profile</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="personal profile.php">Home</a></li>
+        <li><a href="index.html">Profile</a></li>
+        <li><a href="personal profile.php">Projects</a></li>
+        <li><a href="contact.html">Contact Me</a></li>
     </ul>
 </nav>
 
@@ -165,7 +165,7 @@
         IT student passionate about web development, networking, and system design.
         I build clean, responsive, and functional websites.
     </p>
-    <a href="profile.html" class="btn">View Profile</a>
+    <a href="index.html" class="btn">View Profile</a>
 </div>
 
 <!-- SKILLS SECTION -->
@@ -196,18 +196,10 @@
     <h2>Latest Projects</h2>
     <div class="projects">
         <div class="project-card">
-            <h3>Student Registration System</h3>
-            <p>PHP & MySQL based system for managing students.</p>
+            <h3>Personal Profile</h3>
+            <p><i><b><a href="personal profile.php">Everything about Bonface Stailo Jomo (Personal and Educational Background.)</a></b></i></p>
         </div>
-        <div class="project-card">
-            <h3>Online Marketing Website</h3>
-            <p>Responsive website for small businesses.</p>
-        </div>
-        <div class="project-card">
-            <h3>Login System</h3>
-            <p>Secure authentication system using PHP.</p>
-        </div>
-    </div>
+       
 </section>
 <!DOCTYPE html>
 <html lang="en">
@@ -335,7 +327,7 @@
             <h3>Web Developer | IT Student</h3>
 
             <p>
-                I am an IT student passionate about web development, networking, and system design.
+                I am an IT student passionate about web development, networking and system design.
                 I enjoy building modern, responsive websites and learning new technologies.
             </p>
 
@@ -367,7 +359,10 @@
 
             <!-- ACTION BUTTONS -->
             <div class="actions">
-                <a href="cv.pdf" class="btn">Download CV</a>
+                <a href="Bonface.pdf" class="btn">Download and View CV</a>
+      
+</a>
+
                 <a href="contact.html" class="btn">Contact Me</a>
             </div>
 

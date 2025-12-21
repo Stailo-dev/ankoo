@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bonface Stailo | Portfolio</title>
+
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+    }
+
+    /* Profile Section */
+    #profile {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .profile-container {
+      max-width: 1000px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+    }
+
+    /* Text */
+    .profile-text h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .profile-text span {
+      color: #0a66c2;
+    }
+
+    .profile-text h3 {
+      color: #555;
+      margin-bottom: 20px;
+      font-weight: normal;
+    }
+
+    .profile-text p {
+      max-width: 500px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    /* Buttons */
+    .buttons a {
+      display: inline-block;
+      margin-right: 15px;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    .btn {
+      background: #0a66c2;
+      color: #fff;
+    }
+
+    .btn:hover {
+      background: #084b8a;
+    }
+
+    .btn-outline {
+      border: 2px solid #0a66c2;
+      color: #0a66c2;
+    }
+
+    .btn-outline:hover {
+      background: #0a66c2;
+      color: #fff;
+    }
+
+    /* Image */
+    .profile-image img {
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #0a66c2;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .profile-container {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+
+      .buttons a {
+        margin: 10px 5px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Profile Section -->
+  <section id="profile">
+    <div class="profile-container">
+
+      <div class="profile-text">
+        <h1>Hi, I’m <span>Bonface Stailo</span></h1>
+        <h3>Web Developer | IT Enthusiast</h3>
+
+        <p>
+          I am a passionate web developer with experience in building responsive
+          websites using HTML, CSS, JavaScript, PHP, and MySQL. I enjoy creating
+          clean designs and solving real-world problems through technology.
+        </p>
+
+        <div class="buttons">
+          <a href="Bonface.pdf" download class="btn">Download to View CV</a>
+          <a href="contact.html" class="btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="profile-image">
+        <img src="sta.jpeg" alt="Bonface Stailo">
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>

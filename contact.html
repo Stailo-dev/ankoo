@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Section</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+    }
+
+    /* Contact Section */
+    #contact {
+      padding: 70px 20px;
+      background: #fff;
+      text-align: center;
+    }
+
+    #contact h2 {
+      font-size: 2.2rem;
+      color: #0a66c2;
+      margin-bottom: 20px;
+    }
+
+    #contact p {
+      margin-bottom: 40px;
+      color: #555;
+    }
+
+    .contact-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .contact-buttons a {
+      display: inline-block;
+      padding: 15px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      color: #fff;
+      transition: 0.3s ease;
+    }
+
+    .email-btn {
+      background-color: #d44638; /* Gmail red */
+    }
+
+    .email-btn:hover {
+      background-color: #a33226;
+    }
+
+    .phone-btn {
+      background-color: #0a66c2; /* Blue */
+    }
+
+    .phone-btn:hover {
+      background-color: #084b8a;
+    }
+
+    .whatsapp-btn {
+      background-color: #25d366; /* WhatsApp green */
+    }
+
+    .whatsapp-btn:hover {
+      background-color: #1ebe57;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .contact-buttons {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Reach out to me directly via Email, Phone, or WhatsApp.</p>
+
+    <div class="contact-buttons">
+      <!-- Email Button -->
+      <a href="mailto:jomobone22@gmail.com?subject=Hello%20Stailo" class="email-btn">
+        📧 Email Me
+      </a>
+
+      <!-- Phone Button -->
+      <a href="tel:+254716825872" class="phone-btn">
+        📞 Call Me
+      </a>
+
+      <!-- WhatsApp Button -->
+      <a href="https://wa.me/254716825872" target="_blank" class="whatsapp-btn">
+        💬 WhatsApp
+      </a>
+    </div>
+  </section>
+
+</body>
+</html>
